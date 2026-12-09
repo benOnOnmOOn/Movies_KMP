@@ -5,21 +5,32 @@
         id="InvalidPackage"
         message="Invalid package reference in io.ktor:ktor-utils-jvm; not included in Android: `java.lang.management`. Referenced from `io.ktor.util.debug.IntellijIdeaDebugDetector`.">
         <location
-            file="../../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
+            file="../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
     </issue>
 
     <issue
         id="InvalidPackage"
         message="Invalid package reference in io.ktor:ktor-utils-jvm; not included in Android: `java.lang.management`. Referenced from `io.ktor.util.debug.IntellijIdeaDebugDetector`.">
         <location
-            file="../../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
+            file="../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
     </issue>
 
     <issue
         id="InvalidPackage"
         message="Invalid package reference in library; not included in Android: `java.lang.management`. Referenced from `io.ktor.util.debug.IntellijIdeaDebugDetector`.">
         <location
-            file="../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
+            file="../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of com.google.firebase:firebase-perf than 23.0.1 is available: 23.0.2"
+        errorLine1="firebase-perf = &quot;23.0.1&quot;"
+        errorLine2="                ~~~~~~~~">
+        <location
+            file="../gradle/libs.versions.toml"
+            line="24"
+            column="17"/>
     </issue>
 
     <issue
