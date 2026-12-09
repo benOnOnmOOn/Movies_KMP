@@ -14,15 +14,12 @@ plugins {
 
 kotlin {
     @OptIn(ExperimentalAbiValidation::class)
-    abiValidation {
-        enabled.set(true)
-    }
+    abiValidation()
 
     val hostOs = System.getProperty("os.name")
     val arch = System.getProperty("os.arch")
     val nativeTarget =
         when {
-            hostOs == "Mac OS X" && arch == "x86_64" -> macosX64("native")
             hostOs == "Mac OS X" && arch == "aarch64" -> macosArm64("native")
             hostOs == "Linux" -> linuxX64("native")
             // Other supported targets are listed here: https://ktor.io/docs/native-server.html#targets

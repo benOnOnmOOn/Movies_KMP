@@ -47,14 +47,14 @@ internal class LocalMovieRepositoryImpl(
 
     override suspend fun insertFavoriteMovie(movieDto: MovieDto): Result<Unit> =
         withContext(Dispatchers.IO) {
-            runSuspendCatching {
+            runSuspendCatching<Unit> {
                 queries.insertFavaorite(movieDto.toMovieEntity())
             }
         }
 
     override suspend fun deleteFavoriteMovie(movieDto: MovieDto): Result<Unit> =
         withContext(Dispatchers.IO) {
-            runSuspendCatching {
+            runSuspendCatching<Unit> {
                 queries.deleteFavaorite(movieDto.id.toLong())
             }
         }
@@ -68,7 +68,7 @@ internal class LocalMovieRepositoryImpl(
 
     override suspend fun clearPlayingNowMovies(): Result<Unit> =
         withContext(Dispatchers.IO) {
-            runSuspendCatching {
+            runSuspendCatching<Unit> {
                 queries.clearPlayingNow()
             }
         }
@@ -82,7 +82,7 @@ internal class LocalMovieRepositoryImpl(
 
     override suspend fun clearPopularMovies(): Result<Unit> =
         withContext(Dispatchers.IO) {
-            runSuspendCatching {
+            runSuspendCatching<Unit> {
                 queries.clearPopularNow()
             }
         }

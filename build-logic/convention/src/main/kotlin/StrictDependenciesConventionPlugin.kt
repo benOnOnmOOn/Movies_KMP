@@ -42,6 +42,10 @@ class StrictDependenciesConventionPlugin : Plugin<Project> {
                 exclude("org.jetbrains.kotlin", "kotlin-stdlib-jdk7")
                 exclude("org.jetbrains.kotlin", "kotlin-stdlib-jdk8")
 
+                // Don't force app versions onto tooling classpaths (e.g. AGP's androidLintTool),
+                // lint ships with its own Kotlin/coroutines versions and breaks otherwise.
+                if (name.contains("lint", ignoreCase = true)) return@configureEach
+
                 // force deps
                 resolutionStrategy {
                     libs.libraryAliases.forEach {

@@ -1,69 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<issues format="6" by="lint 8.13.0" type="baseline" client="gradle" dependencies="true" name="AGP (8.13.0)" variant="all" version="8.13.0">
+<issues format="6" by="lint 9.5.3" type="baseline" client="gradle" dependencies="true" name="AGP (9.5.3)" variant="all" version="9.5.3">
 
     <issue
         id="InvalidPackage"
         message="Invalid package reference in io.ktor:ktor-utils-jvm; not included in Android: `java.lang.management`. Referenced from `io.ktor.util.debug.IntellijIdeaDebugDetector`.">
         <location
-            file="../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.3.1/e68903fb0fad385dc3b07a440a2d2967f59062b2/ktor-utils-jvm-3.3.1.jar"/>
+            file="../../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
     </issue>
 
     <issue
         id="InvalidPackage"
         message="Invalid package reference in io.ktor:ktor-utils-jvm; not included in Android: `java.lang.management`. Referenced from `io.ktor.util.debug.IntellijIdeaDebugDetector`.">
         <location
-            file="../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.3.1/e68903fb0fad385dc3b07a440a2d2967f59062b2/ktor-utils-jvm-3.3.1.jar"/>
+            file="../../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
     </issue>
 
     <issue
         id="InvalidPackage"
         message="Invalid package reference in library; not included in Android: `java.lang.management`. Referenced from `io.ktor.util.debug.IntellijIdeaDebugDetector`.">
         <location
-            file="../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.3.1/e68903fb0fad385dc3b07a440a2d2967f59062b2/ktor-utils-jvm-3.3.1.jar"/>
+            file="../../../../../.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-jvm/3.6.2/7a7e8e89c7f06c1097cb3165a24f19119bab8bbc/ktor-utils-jvm-3.6.2.jar"/>
     </issue>
 
     <issue
         id="NewerVersionAvailable"
-        message="A newer version of app.cash.sqldelight than 2.0.2 is available: 2.1.0"
-        errorLine1="sqldelight = &quot;2.0.2&quot;"
-        errorLine2="             ~~~~~~~">
+        message="A newer version of com.autonomousapps.dependency-analysis than 3.4.1 is available: 3.21.0"
+        errorLine1="dependency-analysis = &quot;3.4.1&quot;"
+        errorLine2="                      ~~~~~~~">
         <location
             file="../gradle/libs.versions.toml"
-            line="44"
-            column="14"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of app.cash.sqldelight:android-driver than 2.0.2 is available: 2.1.0"
-        errorLine1="sqldelight = &quot;2.0.2&quot;"
-        errorLine2="             ~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="44"
-            column="14"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of app.cash.sqldelight:coroutines-extensions than 2.0.2 is available: 2.1.0"
-        errorLine1="sqldelight = &quot;2.0.2&quot;"
-        errorLine2="             ~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="44"
-            column="14"/>
-    </issue>
-
-    <issue
-        id="NewerVersionAvailable"
-        message="A newer version of app.cash.sqldelight:native-driver than 2.0.2 is available: 2.1.0"
-        errorLine1="sqldelight = &quot;2.0.2&quot;"
-        errorLine2="             ~~~~~~~">
-        <location
-            file="../gradle/libs.versions.toml"
-            line="44"
-            column="14"/>
+            line="18"
+            column="23"/>
     </issue>
 
 </issues>

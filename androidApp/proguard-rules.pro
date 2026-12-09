@@ -67,3 +67,6 @@
 -dontwarn androidx.fragment.app.FragmentTransaction
 -dontwarn androidx.versionedparcelable.CustomVersionedParcelable
 -dontwarn androidx.test.platform.app.InstrumentationRegistry
+# androidx.window (via Compose) references device-provided extension/sidecar APIs
+-dontwarn androidx.window.extensions.**
+-dontwarn androidx.window.sidecar.**

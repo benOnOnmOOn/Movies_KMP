@@ -15,11 +15,13 @@ class KoverConventionPlugin : Plugin<Project> {
             pluginManager.apply("org.jetbrains.kotlinx.kover")
 
             when {
-                pluginManager.hasPlugin("com.android.application") ->
+                pluginManager.hasPlugin("com.android.application") -> {
                     configure<KoverProjectExtension> { configure() }
+                }
 
-                pluginManager.hasPlugin("com.android.library") ->
+                pluginManager.hasPlugin("com.android.library") -> {
                     configure<KoverProjectExtension> { configure() }
+                }
             }
         }
     }
