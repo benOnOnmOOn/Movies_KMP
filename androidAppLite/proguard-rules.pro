@@ -54,3 +54,6 @@
 -dontwarn androidx.vectordrawable.graphics.drawable.AnimatedVectorDrawableCompat
 -dontwarn androidx.vectordrawable.graphics.drawable.VectorDrawableCompat
 -dontwarn androidx.test.platform.app.InstrumentationRegistry
+# androidx.window (via Compose) references device-provided extension/sidecar APIs
+-dontwarn androidx.window.extensions.**
+-dontwarn androidx.window.sidecar.**

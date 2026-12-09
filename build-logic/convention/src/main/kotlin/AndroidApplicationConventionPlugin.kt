@@ -13,7 +13,6 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
         with(target) {
             with(pluginManager) {
                 apply(plugin = "com.android.application")
-                apply(plugin = "org.jetbrains.kotlin.android")
                 apply(plugin = "movies.android.lint")
                 apply(plugin = "com.dropbox.dependency-guard")
                 apply(plugin = "org.jetbrains.kotlin.plugin.compose")

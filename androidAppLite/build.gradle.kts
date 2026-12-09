@@ -69,9 +69,8 @@ dependencies {
 
     implementation(libs.androidx.startup.runtime)
 
+    implementation(libs.androidx.compose.runtime)
     implementation(libs.kermit)
-    debugImplementation(libs.kermit.android.debug)
-    debugImplementation(libs.kermit.core.android.debug)
     releaseImplementation(libs.kermit.core)
 
     testImplementation(libs.junit.jupiter.api)

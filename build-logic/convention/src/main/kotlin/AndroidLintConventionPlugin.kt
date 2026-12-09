@@ -9,11 +9,13 @@ class AndroidLintConventionPlugin : Plugin<Project> {
     override fun apply(target: Project) {
         with(target) {
             when {
-                pluginManager.hasPlugin("com.android.application") ->
+                pluginManager.hasPlugin("com.android.application") -> {
                     configure<ApplicationExtension> { lint.configure(project) }
+                }
 
-                pluginManager.hasPlugin("com.android.library") ->
+                pluginManager.hasPlugin("com.android.library") -> {
                     configure<LibraryExtension> { lint.configure(project) }
+                }
 
                 else -> {
                     pluginManager.apply("com.android.lint")

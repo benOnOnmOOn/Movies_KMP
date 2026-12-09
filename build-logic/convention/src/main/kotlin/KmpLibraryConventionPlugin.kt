@@ -1,6 +1,8 @@
-import com.android.build.api.dsl.androidLibrary
+import com.android.build.api.dsl.KotlinMultiplatformAndroidLibraryExtension
+import com.bz.movies.COMPILE_SDK
 import org.gradle.api.Plugin
 import org.gradle.api.Project
+import org.gradle.api.plugins.ExtensionAware
 import org.gradle.kotlin.dsl.configure
 import org.gradle.kotlin.dsl.withType
 import org.jetbrains.kotlin.gradle.dsl.ExplicitApiMode
@@ -26,14 +28,15 @@ class KmpLibraryConventionPlugin : Plugin<Project> {
             extensions.configure<KotlinMultiplatformExtension> {
                 explicitApi = ExplicitApiMode.Strict
 
-                iosX64()
                 iosArm64()
                 iosSimulatorArm64()
 
-                androidLibrary {
+                (this as ExtensionAware).extensions.configure<KotlinMultiplatformAndroidLibraryExtension> {
                     namespace = "com.bz.movies" + target.project.path.replace(':', '.')
-                    compileSdk = 36
-                    buildToolsVersion = "36.0.0"
+                    compileSdk {
+                        version = release(COMPILE_SDK) { minorApiLevel = 2 }
+                    }
+                    buildToolsVersion = "37.0.0"
                     minSdk = 27
 
                     lint {

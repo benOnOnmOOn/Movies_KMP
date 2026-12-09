@@ -21,8 +21,8 @@ extensions.findByType<DependencyAnalysisSubExtension>()?.apply {
 }
 
 kotlin {
-    androidLibrary {
-        experimentalProperties["android.experimental.kmp.enableAndroidResources"] = true
+    android {
+        androidResources.enable = true
     }
 
     dependencies {
